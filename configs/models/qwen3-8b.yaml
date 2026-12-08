@@ -1,0 +1,10 @@
+# Model config — referenced by name from configs/experiment/*.yaml via `model.name`.
+name: qwen3-8b
+hf_id: Qwen/Qwen3-8B
+revision: b968826d9c46dd6066d109eabc6255188de91218
+backend: hf              # hf | hooked | vllm
+dtype: bfloat16          # bfloat16 on CUDA; falls back to float32 automatically on MPS/CPU
+device_map: auto
+notes: >
+  Primary workhorse for evaluation sweeps (§4 of model registry.md).
+  Also used as the local config unless a run overrides config.model.

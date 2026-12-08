@@ -1,0 +1,1 @@
+"""Burst threshold scaling package."""

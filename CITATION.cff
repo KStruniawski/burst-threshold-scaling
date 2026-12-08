@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "Interventional Threshold Error Scaling in Autoregressive Transformers Under Temporally Concentrated Attention-Head Dropout"
+authors:
+  - family-names: Struniawski
+    given-names: Karol
+    affiliation: "Institute of Information Technology, Warsaw University of Life Sciences -- SGGW, Poland"
+license: MIT
+year: 2026

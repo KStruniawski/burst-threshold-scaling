@@ -1,0 +1,13 @@
+# Second primary model family (model registry Sec 5.4). GATED on Hugging
+# Face: accept Meta's license for this repo and log in (`huggingface-cli login`)
+# on the machine that runs it, or loading fails with a 401/403.
+name: llama-3.1-8b
+hf_id: meta-llama/Llama-3.1-8B-Instruct
+revision: 0e9e39f249a16976918f6564b8830bc894c89659
+backend: hf
+dtype: bfloat16
+device_map: auto
+notes: >
+  Different lineage/tokenizer from Qwen3, so it tests whether the persona-vs-
+  computation contrast is a Qwen3 quirk. Its chat template has no thinking mode
+  (enable_thinking is ignored). Run with configs/experiment/second_model_core.yaml.
